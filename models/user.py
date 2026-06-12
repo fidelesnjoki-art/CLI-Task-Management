@@ -1,17 +1,13 @@
-"""User model for the Project Management CLI."""
-
 class Person:
-    """Base class for inheritance requirement."""
     def __init__(self, name: str, email: str):
         self.name = name
-        self.email = email # Uses setter below
+        self.email = email
     
     def __repr__(self) -> str:
         return f"Person(name='{self.name}', email='{self.email}')"
 
 
 class User(Person):
-    """User inherits from Person. One-to-many: User -> Projects"""
     _id_counter = 1
     
     def __init__(self, name: str, email: str):
